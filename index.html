@@ -1,1 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Load Script</title>
+</head>
+<body>
 
+<button id="loadScriptBtn">Run Script</button>
+
+<script>
+document.getElementById('loadScriptBtn').addEventListener('click', function () {
+    const script = document.createElement('script');
+    script.src = 'INJECT-DIESEN-CODE-V2.js';
+    script.onload = () => console.log('Script loaded.');
+    script.onerror = () => console.error('Failed to load script.');
+    document.body.appendChild(script);
+});
+</script>
+
+</body>
+</html>
